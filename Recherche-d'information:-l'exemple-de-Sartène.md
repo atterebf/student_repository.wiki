@@ -33,10 +33,7 @@ atterrir sur la version numérique de son article «&nbsp;Les
 alignements de Pagliaiu (Sartène, Corse)&nbsp;» publiée sur la
 plateforme Persée (Grosjean 1972). 
 </p>
-<div id="sdfootnote1"><p class="sdfootnote"><a class="sdfootnotesym" name="sdfootnote1sym" href="#sdfootnote1anc">1</a>Ce<font size="2" style="font-size: 10pt">t
-	article est issu d’une </font>communication aux Premières
-	journées historiographiques corses en juillet 2021.</p>
-</div>
+
 <div id="sdfootnote2"><p class="sdfootnote"><a class="sdfootnotesym" name="sdfootnote2sym" href="#sdfootnote2anc">2</a><a class="western" href="https://data.corse.fr/explore/dataset/liste-des-monuments-historiques-en-corse/table/">https://data.corse.fr/explore/dataset/liste-des-monuments-historiques-en-corse/table</a></p>
 </div>
 <div id="sdfootnote3"><p class="sdfootnote"><a class="sdfootnotesym" name="sdfootnote3sym" href="#sdfootnote3anc">3</a><a class="western" href="https://www.pop.culture.gouv.fr/notice/merimee/PA00099118">https://www.pop.culture.gouv.fr/notice/merimee/PA00099118</a></p>
